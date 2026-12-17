@@ -7,7 +7,7 @@ branding:
 
 inputs:
   api-key:
-    description: "SLF Guardian API key (slf_live_...). Free key with 50 calls: POST https://slfguardian.com/v1/keys"
+    description: "SLF Guardian API key (slf_live_...). Free key includes 500 checks per month: POST https://slfguardian.com/v1/keys"
     required: true
   fail-on:
     description: "Fail the job on this verdict or worse: block, review, warn, never"
