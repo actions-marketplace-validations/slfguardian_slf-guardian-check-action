@@ -1,5 +1,7 @@
 # SLF Guardian check (GitHub Action)
 
+> For dependency checks on pull requests, see [SLF Guardian Package Guard](https://github.com/slfguardian/package-guard), which covers npm, PyPI, Go, Rust, Maven and RubyGems, including lockfiles.
+
 Pre-action security checks for a pull request: vet the npm/PyPI packages the PR
 adds and statically audit the source files it changes, before anything merges.
 
@@ -20,7 +22,7 @@ jobs:
           api-key: ${{ secrets.SLF_API_KEY }}
 ```
 
-Get a key with 50 free calls, no signup and no email:
+Get a free key (500 checks per month), no signup and no email:
 
 ```bash
 curl -X POST https://slfguardian.com/v1/keys
@@ -71,9 +73,9 @@ The job summary shows findings with line numbers, for example:
 ## Limits and cost
 
 - 20 calls per minute per key, 40 files / 400 KB per audit, 20 packages per call.
-- A free key gives 50 calls. A busy repository passes that in days, not months;
-  after that the API answers 402 and the job tells you so instead of failing silently.
-- Paid use is 0.01–0.10 USD per successful call (packages 0.02, audit 0.05);
+- A free key includes 500 checks per month; after that the API answers 402 and
+  the job tells you so instead of failing silently.
+- Without a key, x402 pay-per-call prices are 0.005–0.05 USDC per successful call (packages 0.005, audit 0.05); with a key, extra checks cost 0.01 USD each;
   failed calls are not billed.
 
 ## Notes
