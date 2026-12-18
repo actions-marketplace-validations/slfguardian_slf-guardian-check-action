@@ -115,7 +115,7 @@ function packageNamesFromManifest(file, text) {
 async function post(path_, payload) {
   const res = await fetch(`${API}${path_}`, {
     method: "POST",
-    headers: { "content-type": "application/json", authorization: `Bearer ${KEY}` },
+    headers: { "content-type": "application/json", authorization: `Bearer ${KEY}`, "X-SLF-Product": "check", "User-Agent": "slf-guardian-check/1.0 (+https://slfguardian.com)" },
     body: JSON.stringify(payload),
   });
   const text = await res.text();
