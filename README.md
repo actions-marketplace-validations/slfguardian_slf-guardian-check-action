@@ -1,3 +1,5 @@
+Main project: https://github.com/slfguardian/package-guard
+
 # SLF Guardian check (GitHub Action)
 
 > For dependency checks on pull requests, see [SLF Guardian Package Guard](https://github.com/slfguardian/package-guard), which covers npm, PyPI, Go, Rust, Maven and RubyGems, including lockfiles.
