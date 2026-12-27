@@ -90,5 +90,7 @@ The job summary shows findings with line numbers, for example:
 - This action is a thin wrapper: it sends only the changed file contents and the
   package names to `https://slfguardian.com/v1/*`. No repository metadata is sent.
 
+Other free SLF Guardian tools: [website security scan](https://slfguardian.com/scan) and [security tools](https://slfguardian.com/tools).
+
 MIT licensed. API and docs: <https://slfguardian.com/api> · MCP server:
 <https://mcp.slfguardian.com>
